@@ -2,7 +2,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import './Todo.css';
 
-const API_URL = 'http://localhost:8000/todos';
+const API_URL = 'https://daily-tracker-4i7y.onrender.com/todos';
 
 export default function Todo() {
 
